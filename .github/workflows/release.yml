@@ -71,7 +71,7 @@ jobs:
         run: git push --follow-tags
 
       - name: Create Draft Release
-        uses: release-drafter/release-drafter@v7
+        uses: release-drafter/release-drafter@v8
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         with:
